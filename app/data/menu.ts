@@ -1,0 +1,92 @@
+import type { MenuItem } from "~/types";
+
+export const menuData: MenuItem[] = [
+  {
+    id: 1,
+    name: "Битые огурцы с чесноком",
+    description: "Хрустящие огурцы, маринованные в китайском черном уксусе, соевом соусе, чесноке и перечном масле",
+    price: 290,
+    category: "Закуски",
+    image: new URL("../assets/огурцы.webp", import.meta.url).href, // Локальный путь к картинке
+  },
+  {
+    id: 2,
+    name: "Димсамы со свининой и креветкой",
+    description: "Традиционные паровые пельмени в тонком рисовом тесте. Подаются с пикантным соусом",
+    price: 380,
+    category: "Закуски",
+    image: new URL("../assets/свинина.webp", import.meta.url).href,
+  },
+  {
+    id: 3,
+    name: "Древесные грибы Муэр",
+    description: "Холодная закуска из черных древесных грибов с добавлением кинзы, кунжута и заправки чили",
+    price: 320,
+    category: "Закуски",
+    image: new URL("../assets/грибы.webp", import.meta.url).href,
+  },
+  {
+    id: 4,
+    name: "Курица Гунбао",
+    description: "Классическое сычуаньское блюдо: кусочки филе с арахисом, сладким перцем и острым перцем чили",
+    price: 460,
+    category: "Основные блюда",
+    image: new URL("../assets/курица.jpg", import.meta.url).href,
+  },
+  {
+    id: 5,
+    name: "Лапша Вок с говядиной",
+    description: "Пшеничная лапша, обжаренная в соусе черный перец с сочной говядиной, ростками сои и овощами",
+    price: 490,
+    category: "Основные блюда",
+    image: new URL("../assets/вок.jpeg", import.meta.url).href,
+  },
+  {
+    id: 6,
+    name: "Свинина в кисло-сладком соусе",
+    description: "Легендарное блюдо Гобаожоу: хрустящие ломтики свинины в густом карамельном соусе с ананасами",
+    price: 480,
+    category: "Основные блюда",
+    image: new URL("../assets/свинина.webp", import.meta.url).href,
+  },
+  {
+    id: 7,
+    name: "Утка по-пекински (порция)",
+    description: "Нежное мясо утки с хрустящей корочкой. Подается с тонкими блинчиками, соусом Хойсин и луком-пореем",
+    price: 850,
+    category: "Основные блюда",
+    image: new URL("../assets/утка.webp", import.meta.url).href,
+  },
+  {
+    id: 8,
+    name: "Жареное молоко",
+    description: "Популярный кантонский десерт с нежной текстурой внутри и хрустящей панировкой снаружи",
+    price: 260,
+    category: "Десерты",
+    image: new URL("../assets/молоко.jpg", import.meta.url).href,
+  },
+  {
+    id: 9,
+    name: "Моти с матчей и бобами",
+    description: "Традиционные нежные пирожные из клейкого рисового теста с легким кремом",
+    price: 240,
+    category: "Десерты",
+    image: new URL("../assets/мочи.webp", import.meta.url).href,
+  },
+  {
+    id: 10,
+    name: "Китайский чай Да Хун Пао",
+    description: "Знаменитый сильноферментированный улун с богатым древесно-пряным ароматом",
+    price: 300,
+    category: "Напитки",
+    image: new URL("../assets/чай.jpg", import.meta.url).href,
+  },
+  {
+    id: 11,
+    name: "Лимонад Жасмин-Лайм",
+    description: "Освежающий авторский напиток на основе холодного жасминового чая и сока лайма",
+    price: 220,
+    category: "Напитки",
+    image: new URL("../assets/лимонад.webp", import.meta.url).href,
+  }
+];

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Жестко фиксируем цвета для всего сайта в обход настроек Windows */
+:root, html, body {
+  background-color: #FBF9F4 !important;
+  color: #1A1311 !important;
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  color-scheme: light !important; /* Принудительно заставляем браузер работать в светлом режиме */
+}
+
+h1, h2, h3, .restaurant-title, font-serif {
+  font-family: "Cormorant Garamond", "Times New Roman", serif !important;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #0F0A09 !important;
+}
+
+/* Принудительные стили для элементов навигации */
+.bg-tom-thumb-800 { background-color: #1a110f !important; }
+.bg-tom-thumb-700 { background-color: #2d1e1b !important; }
+.bg-tom-thumb-400 { background-color: #c84b31 !important; }
+.bg-tom-thumb-100 { background-color: #f3ece0 !important; }
+.text-tom-thumb-900 { color: #0f0a09 !important; }
+.text-tom-thumb-400 { color: #c84b31 !important; }
+.text-tom-thumb-200 { color: #e2cca8 !important; }

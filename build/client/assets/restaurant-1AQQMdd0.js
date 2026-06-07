@@ -1,0 +1,1 @@
+var e={name:`Wok & Dragon`,address:`Красный проспект, 38 (Центр)`,phone:`+7 (383) 333-88-99`,workHours:`Пн-Вс: 11:00 - 24:00`};export{e as t};

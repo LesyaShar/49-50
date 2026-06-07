@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "restaurant-app-187d1",
+  "private_key_id": "1c9783966ed0dfc1366ac86b30d4ff9c6cb667d0",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDQr2KeinkXABip\neFZ/3SJC8KgKbJEyOUSFeQDhs5iG1o0HjWjiW4wppSr0SZo375IGKHKTxZWJm1gm\n/23Q8eWMuheNCMFzBnptVKPC1OepFOwmrp22jInLm+varPvmACorQYegnHYof3/Z\nYWlFwDf5WpYsx16kU+gj+WddFzI9n9Ng9w7nxB3XTdaEmhVFjJKM1df/G63p5zzQ\n1dSeJ5YevxUfFKRzzD7q9GFB6NJMhnGoSP8GW1Xvvdd+uDfDz0hqKs54tKNYONxS\nkHYmL7FebPa5Ye34DlKfaRxOSjHddtztusKJiFwAM6otldyCu+VUUkt0hfdYtV5+\nwpKg9j+bAgMBAAECggEAN7dTy8Np0AfBDeIoqgvG3Xt2Sg4xd+jNUBt97kSuiPWY\ngrcxFRpfIjFMdht+lseaQ5Wh/a0nny1ADG1vCvXClV+L8SYwy/6jSjRqYpbIYR7K\nbAt75STBl4CCKIi92msZ1yGwTePoMijUYBv/aNWIvEUAymTScmpKlOw+Oh761XOu\nocx4Eq4/3Yeq1vr80cQJSPhDzkCfNTDZ42wSdR2xvps+ZmiRTP+RxZJagSYxJQgV\nIJFhfsR1a6PnIiWg59C1y0zfnK4H3/bjWW++KAN0MfXtH/kyREmSomi8cvaZxw5W\neUbXHueQsAqp4QOZGQDCi5K1OnZgBqA57WwNtJgSOQKBgQDrKEN3zDF/+rHhkw9c\nhi9yT5CEE8Gdo0bwHHY8f8Sg6mIEQIZDzklheyfRN3Jsg+c0xYiYrlGfVjGApvdm\nfjUlkw0Ky2ZJ+Vt98FSUfw82iUUJ/GW56ug9cxyKHq2Eimbs/AgPznpohOddTNjk\n3pTyaJ84MaLw+TMGYu0CUazQYwKBgQDjLndFGcS3+w/8t7HckwU1pNctRa69Non1\nG1g2/YQ8wFtxGa3cEeAFkukr+1L+kYMm5qaIJzdSVZ0BwefhbMnjk8EWdNve5bnv\nmlk1DvlEPzRcDL1RNePjLiqZyKBFzYxoPjn3qrHXqO0KjfNtqHDmHS8cDUOQw7X7\nePdK9y1NaQKBgDwuPbX25+QcwFE+VXwUSygx/IYQmEhDdPAWGJw7BpM36IW2DaZk\nsJrl7ba5PetPhmgW9XI9il4ArQKDuGTef7NyArB0hWUBD80XKE4ohjgqwSRhF5eQ\n6oZvYypl13pIATc8+MMy0FjXSm6yL//ChtPSuoyjB1QsMka8InOpe1SJAoGBALf2\nL3SQKkDFF6wP4AH6N3S599hcHeRwHoSRUPyui39aUHGkVqnm+53n2dLYn9suX6KH\nkYCdKOoOE6aRq0BahJ05T1js5gJ3yfng5a3WYzjFaZPEaSUy20diYfLHiCkeCj17\nbhtEaOB2lQQ/8Efy5wEfzr8LapP2Nw3cZXuZ7mBJAoGAIuQWYqbWwKvOGXs13PN8\nrw0AIb62TBt/SmSCQw+JFLdDjGWTS56zCiNNz/KluboRt1N4CmsNmjNV3WqUOBqI\nnvwJAxmc7YvLC/PxqRQZkIOYqkDHsMZesS4TlDZuFmtiVTIVR6WfhvlcFpAHYWlm\nIB7yJVXhLWBl7Pz9BX8uMj0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@restaurant-app-187d1.iam.gserviceaccount.com",
+  "client_id": "112882983188214890405",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40restaurant-app-187d1.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
